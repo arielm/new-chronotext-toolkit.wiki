@@ -1,9 +1,9 @@
 **Starting point:**  
-- [safetydank's Cinder fork / android-dev branch / commit fecbb291](https://github.com/safetydank/Cinder/tree/fecb2914adce1b081a1ed0884f1c0289b8923af8/android)
-- Updated files to replace (TODO: link)
+- [Safetydank's Cinder fork / android-dev branch / commit fecbb291](https://github.com/safetydank/Cinder/tree/fecb2914adce1b081a1ed0884f1c0289b8923af8/android)
+- A [few makefiles](https://github.com/arielm/patches/tree/master/cinder_android_0.8.5) to replace.
 
 **Pre-requisites:**
-- boost 1.53 in the top Cinder directory (should be there by default)
+- Boost 1.53 in the top Cinder directory (should be there by default)
 - OSX 10.9.5 (other versions may work)
 - [NDK r10b](https://developer.android.com/tools/sdk/ndk) (any version supporting GCC 4.8 should work)
 - [ADT 23.0.2](http://developer.android.com/tools/sdk/eclipse-adt.html) (other versions may work) and platform 15
