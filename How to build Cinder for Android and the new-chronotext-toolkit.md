@@ -7,4 +7,6 @@ Starting point: [safetydank's Cinder fork / android-dev branch / commit fecbb291
 
 **Quickstart:**  
     `cd Cinder/android`  
-    `. ./setup-android` 
+    `. ./setup-android`  
+    `export NDK_MODULE_PATH=$CINDER_PATH/android/prebuilt`  
+    `ndk-build -j4`  
