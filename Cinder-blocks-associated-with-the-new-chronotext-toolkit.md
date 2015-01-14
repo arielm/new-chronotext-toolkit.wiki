@@ -1,7 +1,12 @@
-Place them (or a symbolic-link) into your Cinder/blocks folder.
+Place them (or a symbolic-link) into your `Cinder/blocks` folder.
 
-- [The new-chronotext-toolkit](https://github.com/arielm/new-chronotext-toolkit/tree/develop) (the develop branch is currently up-to-date)
-- [FMOD](https://github.com/arielm/FMOD) (it should replace Cinder's default version, which is not Android ready...)
+**Mandatory:**
+- [new-chronotext-toolkit](https://github.com/arielm/new-chronotext-toolkit/tree/develop) (the develop branch is currently up-to-date)
+
+**Required for any project using the ZFont system:**
 - [Freetype](https://github.com/arielm/Freetype)
 - [Harfbuzz + ICU](https://github.com/arielm/hb-icu)
+
+**Optional:**
+- [FMOD](https://github.com/arielm/FMOD) (replaces Cinder's default version, which is not Android ready...)
 - [POCO](https://github.com/arielm/POCO)
