@@ -2,11 +2,11 @@
 - [How to build Cinder 0.8.5 for Android and the new-chronotext-toolkit](https://github.com/arielm/new-chronotext-toolkit/wiki/How-to-build-Cinder-0.8.5-for-Android-and-the-new-chronotext-toolkit)
 
 **Pre-requisites:**
-- Relevant [Cinder blocks] (https://github.com/arielm/new-chronotext-toolkit/wiki/Cinder-blocks-associated-with-the-new-chronotext-toolkit) in place (*TextTree* only requires the new-chronotext-toolkit)
+- Relevant [Cinder blocks] (https://github.com/arielm/new-chronotext-toolkit/wiki/Cinder-blocks-associated-with-the-new-chronotext-toolkit) in place (*TextTree* only requires the *new-chronotext-toolkit* block)
 - A properly defined `NDK_MODULE_CHAIN` variable
 - Android device connected and accessible via `adb`
 
-1) Open OSX terminal (pointing to your Cinder folder) and enter the sample's folder  
+1) Open OSX terminal (pointing to your Cinder folder)  
 `cd blocks/new-chronotext-toolkit/samples/TextTree/android`  
 
 2) Setup (first time only)  
