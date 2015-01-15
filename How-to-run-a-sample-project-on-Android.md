@@ -13,10 +13,10 @@
 `. ./setup-android`  
 
 3) Build  
-`ndk-build -j4`  
+`ndk-build -j4` (note: *-j4* depends on the number CPU cores)  
 
 4) Package  
-`ant debug` (note: the *debug* used here is not related to performance, unlike XCode or VS) 
+`ant debug` (note: *debug* is not related to performance, unlike with XCode or VS) 
 
 5) Deploy on device  
 `adb install -r bin/TextTree-debug.apk`  
