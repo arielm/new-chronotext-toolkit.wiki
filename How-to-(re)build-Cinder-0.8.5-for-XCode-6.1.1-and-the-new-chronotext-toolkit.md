@@ -1,4 +1,4 @@
-[Pre-builts libs](https://github.com/arielm/patches/tree/master/cinder_0.8.5/lib) are available for OSX and iOS.
+[Pre-builts libs](https://github.com/arielm/patches/tree/master/cinder_0.8.5/lib) are available for OSX (x386, x86_64) and iOS (armv7, arm64 and simulator.)
 
 **Starting point:**
 - Cinder 0.8.5: from [github](https://github.com/cinder/Cinder/tree/v0.8.5) or [pre-packaged](http://libcinder.org/releases/cinder_0.8.5_mac.zip).
