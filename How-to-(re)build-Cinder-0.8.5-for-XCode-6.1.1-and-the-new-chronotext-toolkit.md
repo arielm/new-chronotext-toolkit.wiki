@@ -1,9 +1,12 @@
 **Starting point:**
-- Cinder 0.8.5: from [github](https://github.com/cinder/Cinder/tree/v0.8.5) or [pre-packaged](http://libcinder.org/releases/cinder_0.8.5_mac.zip).  
+- Cinder 0.8.5: from [github](https://github.com/cinder/Cinder/tree/v0.8.5) or [pre-packaged](http://libcinder.org/releases/cinder_0.8.5_mac.zip).
+- [Boost 1.5.3](http://sourceforge.net/projects/boost/files/boost/1.53.0)
 
 **Pre-requisites:**
-- Boost 1.53 in the top Cinder directory (should be there by default)
 - OSX 10.9.5 (other versions may work)
 - XCode 6.1.1
 - [Command Line Tools (OSX 10.9) for XCode 6.1.1](https://developer.apple.com/download)
 
+1) Re-building boost:
+- The [original instructions](http://libcinder.org/docs/v0.8.5/_cinder_boost.html) are demonstrating the principle.
+- Simply use [our modified version](https://github.com/arielm/patches/blob/master/boost_1_53_0/tools/build/v2/user-config.jam) of `user-config.jam`.
