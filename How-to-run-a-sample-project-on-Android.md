@@ -3,7 +3,7 @@
 
 **Pre-requisites:**
 - Relevant [Cinder blocks] (https://github.com/arielm/new-chronotext-toolkit/wiki/Cinder-blocks-associated-with-the-new-chronotext-toolkit) in place (*TextTree* only requires the *new-chronotext-toolkit* block)
-- A properly defined `NDK_MODULE_CHAIN` variable
+- A properly defined `NDK_MODULE_PATH` variable
 - Android device connected and accessible via `adb`
 
 1) Open OSX terminal (pointing to your Cinder folder)  
