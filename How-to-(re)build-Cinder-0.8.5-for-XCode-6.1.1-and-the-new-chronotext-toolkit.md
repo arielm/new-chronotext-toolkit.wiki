@@ -1,4 +1,4 @@
-[Pre-compiled libs](https://github.com/arielm/patches/tree/master/cinder_0.8.5/lib) are available for OSX (x386, x86_64) and iOS (armv7, arm64 and simulator.)
+[Pre-compiled libs](https://github.com/arielm/patches/tree/master/cinder_0.8.5/lib) are available for OSX (i386, x86_64) and iOS (armv7, arm64, i386, x86_64)
 
 **Prerequisites:**
 - OSX 10.9.5 (other versions may work)
@@ -13,4 +13,5 @@
 - The [original instructions](http://libcinder.org/docs/v0.8.5/_cinder_boost.html) are demonstrating the principle.
 - Simply use the [modified version](https://github.com/arielm/patches/blob/master/boost_1_53_0/tools/build/v2/user-config.jam) of `user-config.jam`.
 
-2) Rebuild Cinder: *TBD*
+2) Rebuild Cinder:
+- Changes to apply to [cinder.xcodeproj/project.pbxproj](https://github.com/arielm/patches/blob/9264d7224b41e45c24e332f9eb9b8aaafccfa447/cinder_0.8.5/xcode/cinder.xcodeproj/project.pbxproj#L2538-2702)
