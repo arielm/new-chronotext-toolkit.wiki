@@ -25,13 +25,13 @@ ln -s ~/Downloads/android-ndk32-r10b-darwin-x86_64 android-ndk
 - `touch ~/.bash_profile`
 - `open ~/.bash_profile`
 - Assuming the TextEdit app (or similar) has been launched, insert the following:  
-`export PATH=${PATH}:~/android-sdk/sdk/tools`  
+`export PATH=${PATH}:~/android-sdk/tools`  
 `export PATH=${PATH}:~/android-sdk/platform-tools`  
 `export PATH=${PATH}:~/android-ndk`  
 - Save file and exit TextEdit
 - `source ~/.bash_profile`
 - Exit Terminal (for changes to take effect)
 
-**SDK Manager setup***
+**SDK Manager setup**
 - Open Terminal and type `android`
-- The current version of the toolkit is known to work with the following components (TODO)
+- The current version of the toolkit is known to work with the following components: (TODO)
