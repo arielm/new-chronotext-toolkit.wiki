@@ -20,7 +20,7 @@ cd $HOME
 ln -s ~/Downloads/android-ndk32-r10b-darwin-x86_64 android-ndk
 ```
 
-**Create permanent shortcuts**
+**Create Terminal shortcuts**
 - Open Terminal
 - `touch ~/.bash_profile`
 - `open ~/.bash_profile`
@@ -30,4 +30,8 @@ ln -s ~/Downloads/android-ndk32-r10b-darwin-x86_64 android-ndk
 `export PATH=${PATH}:~/android-ndk`  
 - Save file and exit TextEdit
 - `source ~/.bash_profile`
-- Exit Terminal (for changes to be applied)
+- Exit Terminal (for changes to take effect)
+
+**SDK Manager setup***
+- Open Terminal and type `android`
+- The current version of the toolkit is known to work with the following components (TODO)
