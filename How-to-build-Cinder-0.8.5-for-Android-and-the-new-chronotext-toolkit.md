@@ -1,5 +1,5 @@
 **Starting point:**  
-- [Safetydank's Cinder fork / android-dev branch / commit fecbb291](https://github.com/safetydank/Cinder/tree/fecb2914adce1b081a1ed0884f1c0289b8923af8/android)
+- [Safetydank's Cinder fork / android-dev branch / commit fecbb291](https://github.com/safetydank/Cinder/tree/fecb2914adce1b081a1ed0884f1c0289b8923af8)
 - A [few makefiles](https://github.com/arielm/patches/tree/master/cinder_android_0.8.5) to replace.
 
 **Pre-requisites:**
