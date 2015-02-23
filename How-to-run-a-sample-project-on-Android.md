@@ -3,20 +3,23 @@
 
 **Pre-requisites:**
 - Relevant [Cinder blocks] (https://github.com/arielm/new-chronotext-toolkit/wiki/Cinder-blocks-associated-with-the-new-chronotext-toolkit) in place (*TextTree* only requires the *new-chronotext-toolkit* block)
-- A properly defined `NDK_MODULE_PATH` variable
 - Android device connected and accessible via `adb`
 
-1) Open OSX terminal (pointing to your Cinder folder)  
+1) Define the `CINDER_PATH` variable, e.g.  
+`export CINDER_PATH=~/Documents/Cinder`
+
+2) Go to the sample's `android` folder  
+`cd $CINDER_PATH`  
 `cd blocks/new-chronotext-toolkit/samples/TextTree/android`  
 
-2) Setup (first time only)  
-`. ./setup-android`  
+3) Setup (first time only)  
+`./setup.sh`  
 
-3) Build  
-`ndk-build -j4` (note: *-j4* depends on the number CPU cores)  
+4) Compile (C++)  
+`ndk-build -j8` (note: *-j8* depends on the number CPU cores)  
 
-4) Package  
+5) Compile (Java) and package  
 `ant debug` (note: *debug* is not related to performance, unlike with XCode or VS) 
 
-5) Deploy on device  
+6) Deploy on device  
 `adb install -r bin/TextTree-debug.apk`  
