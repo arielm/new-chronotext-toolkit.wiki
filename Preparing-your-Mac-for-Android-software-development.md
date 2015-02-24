@@ -2,7 +2,7 @@
 - OSX 10.9.5 (other versions may work)
 - Java (TODO: describe further)
 
-**SDK**
+**Install SDK**
 - Download [SDK Tools r23.0.2](http://dl.google.com/android/android-sdk_r23.0.2-macosx.zip)
 - Extract archive, e.g. resulting in the following folder: `~/Downloads/android-sdk-macosx`
 - Create the `android-sdk` symbolic link:
@@ -11,7 +11,7 @@ cd $HOME
 ln -s ~/Downloads/android-sdk-macosx android-sdk
 ```
 
-**NDK**
+**Install NDK**
 - Download [NDK r10b](http://dl.google.com/android/ndk/android-ndk32-r10b-darwin-x86_64.tar.bz2)
 - Extract archive, e.g. resulting in the following folder: `~/Downloads/android-ndk32-r10b-darwin-x86_64`
 - Create the `android-ndk` symbolic link:
@@ -24,14 +24,23 @@ ln -s ~/Downloads/android-ndk32-r10b-darwin-x86_64 android-ndk
 - Open Terminal
 - `touch ~/.bash_profile`
 - `open ~/.bash_profile`
-- Assuming the TextEdit app (or similar) has been launched, insert the following:  
+- Assuming TextEdit (or a similar app) has been launched, insert the following:  
 `export PATH=${PATH}:~/android-sdk/tools`  
 `export PATH=${PATH}:~/android-sdk/platform-tools`  
 `export PATH=${PATH}:~/android-ndk`  
-- Save file and exit TextEdit
+- Save the file and close TextEdit
 - `source ~/.bash_profile`
-- Exit Terminal (for changes to take effect)
+- Leave Terminal, for changes to take effect.
+- Next time you enter Terminal, commands such as `adb` or `ndk-build` will be available
 
-**SDK Manager setup**
-- Open Terminal and type `android`
-- The current version of the toolkit is known to work with the following components: (TODO)
+**Install additional SDK components**
+- Open Terminal and launch the SDK Manager via the `android` command
+- The [current version of the new-chronotext-toolkit](https://github.com/arielm/new-chronotext-toolkit/tree/develop) requires the following components:
+  + Tools
+    - Android SDK Tools r23.0.2
+    - Android SDK Platform-tools r21
+    - Android SDK Build-tools r21.1.2
+  + Android 4.0.3 (API 15)
+    - SDK Platform
+    - ARM EABI v7a System Image
+    - Google APIs
