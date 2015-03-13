@@ -1,4 +1,6 @@
-The [develop branch](https://github.com/arielm/new-chronotext-toolkit/tree/develop) is currently up-to-date.
+**Status**
+- Windows development is temporarily not supported, until full C++11 compliance is implemented. Note: some features (e.g. the *XFont* text-rendering system) have been previously supported via Visual Studio 2012, up-to [this commit](https://github.com/arielm/new-chronotext-toolkit/tree/latest-vc11).
+- The [develop branch](https://github.com/arielm/new-chronotext-toolkit/tree/develop) is currently up-to-date.
 
 **Additional resources:**
 - The [patches](https://github.com/arielm/patches) repo: pre-compiled libs and stuff.
