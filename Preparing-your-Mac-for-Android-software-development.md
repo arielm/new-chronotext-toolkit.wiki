@@ -35,7 +35,7 @@ ln -s ~/Downloads/android-ndk32-r10b-darwin-x86_64 android-ndk
 
 **Install additional SDK components**
 - Open Terminal and launch the SDK Manager via the `android` command
-- The [current version of the new-chronotext-toolkit](https://github.com/arielm/new-chronotext-toolkit/tree/develop) requires the following components:
+- The [latest stable version of the new-chronotext-toolkit](https://github.com/arielm/new-chronotext-toolkit/tree/v4.0.0) requires the following components:
   + Tools
     - Android SDK Tools r23.0.2
     - Android SDK Platform-tools r21
