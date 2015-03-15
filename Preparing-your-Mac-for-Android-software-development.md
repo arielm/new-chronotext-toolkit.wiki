@@ -1,6 +1,6 @@
 **Pre-requisites**
 - OSX 10.9.5 (other versions may work)
-- Java (TODO: describe further)
+- Java and Apache Ant (TODO: describe further)
 
 **Install SDK**
 - Download [SDK Tools r23.0.2](http://dl.google.com/android/android-sdk_r23.0.2-macosx.zip)
@@ -35,7 +35,7 @@ ln -s ~/Downloads/android-ndk32-r10b-darwin-x86_64 android-ndk
 
 **Install additional SDK components**
 - Open Terminal and launch the SDK Manager via the `android` command
-- The [latest stable version of the new-chronotext-toolkit](https://github.com/arielm/new-chronotext-toolkit/tree/v4.0.0) requires the following components:
+- The [latest stable release of the new-chronotext-toolkit](https://github.com/arielm/new-chronotext-toolkit/tree/v4.0.0) requires the following components:
   + Tools
     - Android SDK Tools r23.0.2
     - Android SDK Platform-tools r21
