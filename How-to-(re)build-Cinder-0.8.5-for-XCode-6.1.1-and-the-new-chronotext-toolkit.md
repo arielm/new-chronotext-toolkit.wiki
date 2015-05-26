@@ -14,4 +14,4 @@
 - Simply use this [modified version](https://github.com/arielm/patches/blob/master/boost_1_53_0/tools/build/v2/user-config.jam) of `user-config.jam`.
 
 2) Rebuild Cinder:
-- Changes to apply to [cinder.xcodeproj/project.pbxproj](https://github.com/arielm/patches/blob/0382de1f6e38911060aef414eaac73fe054fbb0b/cinder_0.8.5/xcode/cinder.xcodeproj/project.pbxproj#L2538-2747)
+- Changes to apply to [cinder.xcodeproj/project.pbxproj](https://github.com/arielm/patches/blob/master/cinder_0.8.5/xcode/cinder.xcodeproj/project.pbxproj#L2538-2747)
