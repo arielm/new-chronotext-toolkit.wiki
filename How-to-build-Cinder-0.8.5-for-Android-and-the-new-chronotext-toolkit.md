@@ -4,7 +4,7 @@
 - A [few files](https://github.com/arielm/patches/tree/master/cinder_android_0.8.5) to replace.
 
 **Pre-requisites:**
-- OSX 10.10 (other versions may work)
+- OSX 10.10.3 (other versions may work)
 - [NDK r10e](https://developer.android.com/tools/sdk/ndk) (any version supporting GCC 4.9 should work)
 - [SDK Tools r24.2.0](http://developer.android.com/tools/sdk/tools-notes.html), with SDK Platform 16 (other versions may work)
 
