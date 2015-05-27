@@ -1,17 +1,20 @@
-[Pre-compiled libs](https://github.com/arielm/patches/tree/master/cinder_0.8.5/lib) are available for OSX (i386, x86_64) and iOS (armv7, arm64, i386, x86_64)
-
-**Prerequisites:**
-- OSX 10.9.5 (other versions may work)
-- XCode 6.1.1
-- [Command Line Tools (OSX 10.9) for XCode 6.1.1](https://developer.apple.com/download)
-
 **Starting point:**
 - Cinder 0.8.5: from [github](https://github.com/cinder/Cinder/tree/v0.8.5) or [pre-packaged](http://libcinder.org/releases/cinder_0.8.5_mac.zip).
-- [Boost 1.5.3](http://sourceforge.net/projects/boost/files/boost/1.53.0)
+- A [few files](https://github.com/arielm/patches/tree/master/cinder_0.8.5) to replace.
 
-1) Rebuild boost:
-- The [original instructions](http://libcinder.org/docs/v0.8.5/_cinder_boost.html) are demonstrating the principle.
-- Simply use this [modified version](https://github.com/arielm/patches/blob/master/boost_1_53_0/tools/build/v2/user-config.jam) of `user-config.jam`.
+If you don't want to rebuild, you should be ready to develop for OSX and iOS with the toolkit. Otherwise...
+ 
+**Prerequisites:**
+- OSX 10.10.3 (other versions may work)
+- XCode 6.1.1 (other versions may work)
+- *Command Line Tools* for your OSX + XCode pair.
 
-2) Rebuild Cinder:
-- Changes to apply to [cinder.xcodeproj/project.pbxproj](https://github.com/arielm/patches/blob/master/cinder_0.8.5/xcode/cinder.xcodeproj/project.pbxproj#L2538-2747)
+1) Rebuild Boost via the [chronotext-boost repository](https://github.com/arielm/chronotext-boost/tree/1.53).
+
+2) Rebuild Cinder:  
+`cd Cinder/xcode`  
+`./fullbuild.sh` 
+
+**Notes:**
+- Libraries will be built for the following targets: OSX (i386, x86_64) and iOS (armv7, arm64, i386, x86_64.)
+- iOS apps based on Cinder's *AppNative* are not working anymore when using *modern* XCode + iOS SDK pairs (in any case: iOS apps based on the [CinderSketch](https://github.com/arielm/new-chronotext-toolkit/blob/master/src/chronotext/cinder/CinderSketch.h) system are fully-supported...)
