@@ -15,5 +15,13 @@
 2) Define the NDK_MODULE_PATH variable, e.g.  
     `export NDK_MODULE_PATH=~/Documents/Cinder/android/prebuilt`  
 
-3) Build libcinder.a (currently: only for the arm-v7 architecture):  
+3) Build libcinder.a:
     `ndk-build -j4`  
+
+**Notes:**
+- The only supported architecture is arm-v7:
+  - Older ARM architectures are not supported anyway on Android 4+ systems.
+  - Architectures like Intel or MIPS not mostly irrelevant.
+  - Support for ARM 64-bit will follow (meanwhile: 64-bit devices are capable of running 32-bit apps.)
+- Android apps based on Cinder's *AppNative* are not intended to work (in any case: iOS apps based on the [CinderSketch](https://github.com/arielm/new-chronotext-toolkit/blob/master/src/chronotext/cinder/CinderSketch.h) system are fully-supported...)
+- Boost can be rebuilt for Android via the [chronotext-boost repository](https://github.com/arielm/chronotext-boost).
