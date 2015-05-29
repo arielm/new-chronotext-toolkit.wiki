@@ -1,9 +1,9 @@
 **Pre-requisites**
-- OSX 10.9.5 (other versions may work)
+- OSX 10.9.5 (other versions may work.)
 - Java SDK and Apache Ant, both running from the command-line.
 
 **Install SDK**
-- Download [SDK Tools r23.0.2](http://dl.google.com/android/android-sdk_r23.0.2-macosx.zip)
+- Download [SDK Tools r23.0.2](http://dl.google.com/android/android-sdk_r23.0.2-macosx.zip) (other versions may work.)
 - Extract archive, e.g. resulting in the following folder: `~/Downloads/android-sdk-macosx`
 - Create the `android-sdk` symbolic link:
 ```
@@ -12,7 +12,7 @@ ln -s ~/Downloads/android-sdk-macosx android-sdk
 ```
 
 **Install NDK**
-- Download [NDK r10b](http://dl.google.com/android/ndk/android-ndk32-r10b-darwin-x86_64.tar.bz2)
+- Download [NDK r10b](http://dl.google.com/android/ndk/android-ndk32-r10b-darwin-x86_64.tar.bz2) (other versions may work.)
 - Extract archive, e.g. resulting in the following folder: `~/Downloads/android-ndk32-r10b-darwin-x86_64`
 - Create the `android-ndk` symbolic link:
 ```
