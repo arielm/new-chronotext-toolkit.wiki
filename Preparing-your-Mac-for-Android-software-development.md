@@ -1,6 +1,6 @@
 **Pre-requisites**
 - OSX 10.9.5 (other versions may work)
-- Java and Apache Ant (TODO: describe further)
+- Java SDK and Apache Ant, both running from the command-line.
 
 **Install SDK**
 - Download [SDK Tools r23.0.2](http://dl.google.com/android/android-sdk_r23.0.2-macosx.zip)
