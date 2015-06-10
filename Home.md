@@ -2,6 +2,10 @@
 - The latest stable release is [v4.0.0](https://github.com/arielm/new-chronotext-toolkit/tree/v4.0.0).
 - The Windows platform is temporarily not supported. Note: some features (like the *XFont* text-rendering system) have been previously supported via Visual Studio 2012, up-to [this commit](https://github.com/arielm/new-chronotext-toolkit/tree/latest-vc11).
 
+**Roadmap**
+- Some final tweaks are currently taking place in the [develop branch](https://github.com/arielm/new-chronotext-toolkit/tree/develop), which will be soon merged as the last release of the toolkit in its current form.
+- The *next-generation* toolkit will integrate CMake, Emscripten, Spidermonkey, glNext, etc.
+
 **Additional resources:**
 - The [patches](https://github.com/arielm/patches) repo: pre-compiled libs and stuff.
 - The [chronotext-playground](https://github.com/arielm/chronotext-playground) repo: feature-based samples and tests.  
