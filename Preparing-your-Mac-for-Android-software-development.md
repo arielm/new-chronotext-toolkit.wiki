@@ -29,7 +29,6 @@ ln -s ~/Downloads/android-ndk32-r10b-darwin-x86_64 android-ndk
 `export PATH=${PATH}:~/android-sdk/platform-tools`  
 `export PATH=${PATH}:~/android-ndk`  
 - Save the file and close TextEdit
-- `source ~/.bash_profile`
 - Leave Terminal, for changes to take effect.
 - Next time you enter Terminal, commands such as `adb` or `ndk-build` will be available
 
