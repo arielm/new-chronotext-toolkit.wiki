@@ -4,7 +4,7 @@
 
 **Roadmap**
 - Some final tweaks are currently taking place in the [develop branch](https://github.com/arielm/new-chronotext-toolkit/tree/develop), which will be soon merged as the last release of the toolkit in its current form.
-- The *next-generation* toolkit will integrate CMake, Emscripten, Spidermonkey, glNext, etc.
+- The [next-generation toolkit](https://github.com/arielm/chronotext-cross) will integrate CMake, Emscripten, Spidermonkey, glNext, etc.
 
 **Additional resources:**
 - The [patches](https://github.com/arielm/patches) repo: pre-compiled libs and stuff.
